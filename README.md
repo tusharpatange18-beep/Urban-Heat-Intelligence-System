@@ -113,7 +113,7 @@ Open `dashboard/UHIS_Dashboard.pbix` in Power BI Desktop to view the dashboards.
 ## Author
 
 **Tushar Patange**
-[LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [GitHub](https://github.com/YOUR_GITHUB_USERNAME) · [Email](mailto:YOUR_EMAIL@example.com)
+[LinkedIn](https://linkedin.com/in/tushar-patange)
 
 ## License
 
