@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+.venv-1/
+venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache
+cache/
+
+# Build
+build/
+dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Models
+*.pkl
+*.joblib
+
+# Large raster/data files
+*.hdf
+*.tif
+*.tiff
+
+# Temporary
+*.tmp
+
+# Output folders
+outputs/
+models/
+
+# Raw datasets
+Data/raw/
+
+# Processed data
+Data/processed/
+
+# Dashboard exports
+dashboard/
