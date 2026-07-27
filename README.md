@@ -2,9 +2,7 @@
 
 Predicting urban land surface temperature from satellite and weather data, visualized in an interactive Power BI dashboard.
 
-<p align="center">
-  <img src="assets/dashboard1_overview.png" alt="Urban Heat Overview Dashboard" width="90%">
-</p>
+![Urban Heat Overview Dashboard](screenshots/urban_heat_overview.png)
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
@@ -57,15 +55,11 @@ flowchart LR
 
 **Environmental Drivers** — air temperature, humidity, rainfall, wind, and cloud cover vs. land surface temperature.
 
-<p align="center">
-  <img src="assets/dashboard2_environmental.png" alt="Environmental Drivers Dashboard" width="90%">
-</p>
+![Environmental Drivers Dashboard](screenshots/environmental_drivers.png)
 
 **Machine Learning** — model performance, predicted vs. actual temperature, and feature importance.
 
-<p align="center">
-  <img src="assets/dashboard3_ml.png" alt="Machine Learning Dashboard" width="90%">
-</p>
+![Machine Learning Dashboard](screenshots/machine_learning_dashboard.png)
 
 ## Machine Learning Results
 
