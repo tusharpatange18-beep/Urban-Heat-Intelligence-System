@@ -67,6 +67,7 @@ flowchart LR
 |---|---|---|---|
 | **Linear Regression** ✅ | **1.87** | **2.80** | -1.36 |
 
+
 - **MAE** — average absolute prediction error, in °C.
 - **RMSE** — similar to MAE but penalizes larger errors more heavily.
 - **R²** — variance explained relative to a mean baseline; negative means the model currently underperforms that baseline.
